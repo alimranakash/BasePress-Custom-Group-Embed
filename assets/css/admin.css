@@ -1,0 +1,60 @@
+#plugin-client-modal {
+    position: fixed;
+    background: #c8c8c859;
+    top: 0;
+    border: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#plugin-client-modal-loader {
+    position: absolute;
+}
+
+/* BasePress Custom Group Admin Styles */
+.section-shortcode {
+    margin-top: 10px;
+    padding: 10px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.shortcode-row {
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.shortcode-row:last-child {
+    margin-bottom: 0;
+}
+
+.shortcode-row label {
+    min-width: 120px;
+    font-weight: 600;
+    font-size: 12px;
+    color: #555;
+}
+
+.bp-shortcode-input {
+    flex: 1;
+    font-family: monospace;
+    font-size: 12px;
+    padding: 4px 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    background: #fff;
+}
+
+.bp-copy-button {
+    font-size: 11px;
+    padding: 2px 8px;
+    height: auto;
+    line-height: 1.4;
+}

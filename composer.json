@@ -1,0 +1,19 @@
+{
+    "authors": [
+        {
+            "name": "Worzen",
+            "email": "hi@worzen.io"
+        }
+    ],
+    "require": {
+        "codexpert/plugin": "dev-master"
+    },
+    "autoload": {
+        "psr-4": {
+            "Worzen\\Basepress_Custom_Group_Display\\" : "classes/",
+            "Worzen\\Basepress_Custom_Group_Display\\App\\" : "app/",
+            "Worzen\\Basepress_Custom_Group_Display\\API\\" : "api/"
+        },
+        "files": [ "inc/functions.php" ]
+    }
+}
